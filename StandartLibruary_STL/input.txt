@@ -1,0 +1,11 @@
+Стандартная библиотека шаблонов (STL) предоставляет мощные инструменты для работы с данными.
+Библиотека STL содержит контейнеры, итераторы и алгоритмы. Каждый контейнер библиотеки
+поддерживает итераторы. Программист использует библиотеку STL каждый день, ведь STL
+экономит время и снижает количество ошибок.
+
+STL is a Standard Template Library for C++. The library provides containers, iterators
+and algorithms. Every container in the STL library supports iterators. A good programmer
+uses the STL library every day in 2024.
+
+Бібліотека STL корисна для розробників. Розробник використовує бібліотеку STL щодня,
+адже STL економить час і зменшує кількість помилок.
